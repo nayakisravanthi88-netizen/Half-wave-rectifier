@@ -52,3 +52,7 @@ The project can be simulated using:
 - Icarus Verilog
 - EDA Playground
 
+Author 
+
+Sravanthi 
+
